@@ -1,0 +1,5 @@
+{
+  "name": "FixMyStreet - Local Problem Reporting",
+  "description": "A platform for citizens to report and track local issues like broken roads, garbage piles, and street light failures.",
+  "requestFramePermissions": ["geolocation"]
+}
